@@ -1,0 +1,128 @@
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(32, 37%, 92%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Montserrat", sans-serif;
+}
+
+.container{
+    display: flex;
+    max-width: 600px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.container .left-col{
+    flex-basis: 50%;
+    background-image: url('./images/image-product-desktop.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.container .right-col{
+    flex-basis: 50%;
+    padding: 30px 32px 32px;
+    background-color: #fff;
+}
+
+.right-col .col-header{
+    text-transform: uppercase;
+    color: hsl(228, 12%, 48%);
+    font-size: 12px;
+    letter-spacing: 5px;
+    font-weight: 600;
+}
+
+.right-col .col-heading{
+    font-family: "Fraunces", serif;
+    font-weight: 700;
+    line-height: 1;
+    margin-top: 22px;
+    margin-bottom: 22px;
+}
+
+.right-col .col-para{
+    font-size: 14px;
+   color:hsl(228, 12%, 48%);
+   line-height: 1.4;
+   font-weight: 500;
+}
+
+.right-col .price-wrapper{
+    margin: 24px 0 28px;
+    display: flex;
+    align-items: center;
+}
+
+.price-wrapper span:first-child{
+    color: hsl(158, 36%, 37%);
+    font-weight: 700;
+    font-family: "Fraunces", serif;
+    font-size: 32px;
+    margin-right: 16px;
+}
+
+.price-wrapper span:last-child{
+    font-size: 12px;
+    color: hsl(228, 12%, 48%);
+}
+
+.add-to-cart-btn{
+    background-color: hsl(158, 42%, 18%);
+    color: #fff;
+    padding: 16px 48px;
+    border: none;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-family: inherit;
+    font-weight: 700;
+    width: 100%;
+}
+
+.add-to-cart-btn img{
+    margin-right: 12px;
+}
+
+/* sm: min-width: 640px (small screens, e.g., large smartphones)
+md: min-width: 768px (medium screens, e.g., tablets)
+lg: min-width: 1024px (large screens, e.g., laptops)
+xl: min-width: 1280px (extra-large screens, e.g., desktops)
+2xl: min-width: 1536px (huge monitors) */
+
+
+
+
+@media screen and (max-width: 768px) {
+    .container{
+        padding: 0 20px;
+    }
+}
+
+@media screen and (max-width: 640px) {
+        .container{
+            flex-direction: column;
+        }
+
+        .container .left-col{
+            background-position: 50% 35%;
+            height: 350px;
+            flex-basis: unset;
+        }
+       .container .right-col{
+            flex-basis: unset;
+        }
+}
+
